@@ -1,98 +1,98 @@
-# Gerenciamento de reservas
+# Reservation Management
 
-## Telas do projeto
+## Project Screens
 
 ### 1 - Home
 
-> Home ao carregar a página
+> Home page when loading the application
 
-![Home Padrão](https://i.imgur.com/dDhoUdx.png)
+![Default Home](https://i.imgur.com/dDhoUdx.png)
 
-### 2 - Autenticação
+### 2 - Authentication
 
-> Verificar se cliente já possui cadastro
+> Check if the customer already has an account
 
 ![Login](https://i.imgur.com/DNNV4dC.png)
 
-> Formulário de cadastro do cliente
+> Customer registration form
 
-![Cadastro de usuários](https://i.imgur.com/e3JJPao.png)
+![User Registration](https://i.imgur.com/e3JJPao.png)
 
-### 3 - Fazer a reserva
+### 3 - Make a Reservation
 
-> Código de verificação do e-mail
+> Email verification code
 
-![Verificação do e-mail](https://i.imgur.com/TMvA4Od.png)
+![Email Verification](https://i.imgur.com/TMvA4Od.png)
 
-> Revisar dados e confirmar reserva
+> Review the information and confirm the reservation
 
-![Revisar dados e confirmar reserva](https://i.imgur.com/VvnOwwf.png)
+![Review and Confirm Reservation](https://i.imgur.com/VvnOwwf.png)
 
-> E-mail de confirmação da reserva
+> Reservation confirmation email
 
-![E-mail de confirmação](https://i.imgur.com/jh4aAzI.jpg)
+![Reservation Confirmation Email](https://i.imgur.com/jh4aAzI.jpg)
 
-## O que foi utilizado
+## Technologies Used
 
 ### Front-end:
 
-- Nuxt.JS
-- TypeScript
-- Tailwind CSS
-- Pinia para gerenciamento de estados
+* Nuxt.js
+* TypeScript
+* Tailwind CSS
+* Pinia for state management
 
-### Back-end
+### Back-end:
 
-- PHP 8.2
-- Laravel 11
-- MySQL
-- Docker
-- Sistema de autenticação com Laravel Sanctum
-- Testes unitários e integração com Pest
+* PHP 8.2
+* Laravel 11
+* MySQL
+* Docker
+* Authentication with Laravel Sanctum
+* Unit and integration tests with Pest
 
-## Funcionalidades
+## Features
 
-- [x] Verificação e Cadastro de usuário
-- [x] Disparo de e-mails
-- [x] Fazer uma reserva
-- [x] Editar dados
+* [x] User verification and registration
+* [x] Email notifications
+* [x] Make a reservation
+* [x] Edit user information
 
-## Como rodar
+## How to Run
 
-#### Pré-Requisitos
+#### Prerequisites
 
-- Node
-- PHP 8.2
-- Docker
+* Node
+* PHP 8.2
+* Docker
 
-#### Antes de tudo, clone este repositório
+#### First, clone this repository
 
 ```bash
     git clone https://github.com/TeuSoares/reservation-management.git
 ```
 
-#### Configurando servidor 👇
+#### Setting up the server 👇
 
-1. Inicialize o servidor e entre no container do app
+1. Start the server and enter the app container
 
 ```bash
     docker compose up -d nginx
     docker compose exec app bash
 ```
 
-2. Instale as dependências
+2. Install the dependencies
 
 ```bash
     composer install
 ```
 
-3. Crie o arquivo `.env` e configure as varíaveis necessárias
+3. Create the `.env` file and configure the required variables
 
 ```bash
     cp .env.example .env
 ```
 
-```
+```text
 DB_CONNECTION=mysql
 DB_HOST=mysql
 DB_PORT=3306
@@ -101,7 +101,7 @@ DB_USERNAME=
 DB_PASSWORD=
 ```
 
-```
+```text
 MAIL_MAILER=
 MAIL_HOST=
 MAIL_PORT=
@@ -110,48 +110,50 @@ MAIL_PASSWORD=
 MAIL_ENCRYPTION=
 ```
 
-4. Execute os comandos: `php artisan key:generate` e `php artisan config:cache`
+4. Run the following commands: `php artisan key:generate` and `php artisan config:cache`
 
-5. Após criar seu banco de dados e configura-lo no .env, você pode fazer a migração das tabelas necessárias. Para isso rode o comando `php artisan migrate`
+5. After creating your database and configuring it in the `.env` file, you can run the required database migrations. To do so, run:
 
-#### Inicializando o front-end 👇
+`php artisan migrate`
 
-1. Acesse a pasta web
+#### Starting the front-end 👇
+
+1. Access the web folder
 
 ```bash
     cd web
 ```
 
-2. Instalando dependências
+2. Install the dependencies
 
 ```bash
     npm install
 ```
 
-3. Configure o .env
+3. Configure the `.env` file
 
 ```bash
     cp .env.example .env
 ```
 
-```
+```text
 API_URL='http://localhost/api'
 ```
 
-4. Inicializar projeto
+4. Start the project
 
 ```bash
     npm run dev
 ```
 
-## Autor
+## Author
 
-- **Mateus Soares** [Linkedin](https://www.linkedin.com/in/mateus-soares-santos/)
+* **Mateus Soares** [LinkedIn](https://www.linkedin.com/in/mateus-soares-santos/)
 
-## Versão
+## Version
 
 1.0.0
 
-## Licença
+## License
 
-Este projeto está licenciado sob a Licença MIT.
+This project is licensed under the MIT License.
