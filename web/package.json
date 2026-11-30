@@ -21,8 +21,8 @@
   },
   "devDependencies": {
     "@iconify-json/uil": "^1.2.3",
-    "nuxt": "^3.15.2",
+    "nuxt": "^3.21.11",
     "typescript": "^5.7.3",
-    "vue-tsc": "^2.1.10"
+    "vue-tsc": "^3.3.14"
   }
 }
